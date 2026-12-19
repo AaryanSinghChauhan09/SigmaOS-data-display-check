@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-display-check-maintenance
-description: Maintain SigmaOS-data-display-check (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-display-check (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-display-check Maintenance & Parity Skill
