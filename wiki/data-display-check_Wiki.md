@@ -1,6 +1,6 @@
 # SigmaOS-data-display-check Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-validation
 
 ## Component contract
 
