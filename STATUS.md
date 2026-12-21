@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Data display check component for SigmaOS (declared scaffold; see STATUS.md).
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-validation.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-display-check` · Version `0.1.0` · Kind `data_engineering` · Category `Data Engineering`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
