@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-data-validation
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-display-check`
 - **Maturity:** Implemented
 - **Language:** rust
 
